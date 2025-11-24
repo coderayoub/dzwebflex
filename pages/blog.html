@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blog — DZ Web Flow</title>
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+<header>
+  <div class="container navbar">
+    <a class="logo" href="../index.html"><span class="badge">DZ</span><div>DZ Web Flow</div></a>
+    <div class="burger"><span></span><span></span><span></span></div>
+    <ul class="nav-links">
+      <li><a class="i18n" data-en="Home" data-ar="الرئيسية" href="../index.html">Home</a></li>
+      <li><a class="i18n" data-en="Services" data-ar="الخدمات" href="services.html">Services</a></li>
+      <li><a class="i18n" data-en="Products" data-ar="المنتجات" href="products.html">Products</a></li>
+      <li><a class="i18n" data-en="Portfolio" data-ar="الأعمال" href="portfolio.html">Portfolio</a></li>
+      <li><a class="active i18n" data-en="Blog" data-ar="المدونة" href="blog.html">Blog</a></li>
+      <li><a class="i18n" data-en="About" data-ar="من نحن" href="about.html">About</a></li>
+      <li><a class="i18n" data-en="Contact" data-ar="تواصل" href="contact.html">Contact</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button class="lang-toggle">AR</button>
+      <a class="button-outline i18n" data-en="Get Quote" data-ar="احصل على عرض" href="contact.html">Get Quote</a>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="hero" style="padding:90px 0 50px;">
+    <div class="wave-bg"></div>
+    <div class="container content">
+      <div class="copy slide-up">
+        <span class="badge-soft">Insights</span>
+        <h1 class="i18n" data-en="Ideas for faster digital growth" data-ar="أفكار لنمو رقمي أسرع">Ideas for faster digital growth</h1>
+        <p class="i18n" data-en="Stories, playbooks, and updates from the DZ Web Flow team." data-ar="قصص وخطط وتحديثات من فريق DZ Web Flow.">Stories, playbooks, and updates from the DZ Web Flow team.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section reveal">
+    <div class="container blog-grid">
+      <article class="blog-card">
+        <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=800&q=80" alt="Automation">
+        <h3 class="i18n" data-en="Marketing automation stack for 2024" data-ar="حزمة أتمتة التسويق لعام 2024">Marketing automation stack for 2024</h3>
+        <p class="muted">Zapier vs. Make, CRM flows, and quick wins for teams.</p>
+        <a class="btn-link" href="#">Read more</a>
+      </article>
+      <article class="blog-card">
+        <img src="https://images.unsplash.com/photo-1506617420156-8e4536971650?auto=format&fit=crop&w=800&q=80" alt="Design">
+        <h3 class="i18n" data-en="Building a clean digital brand" data-ar="بناء علامة رقمية نظيفة">Building a clean digital brand</h3>
+        <p class="muted">Minimalist direction, type pairing, and motion cues.</p>
+        <a class="btn-link" href="#">Read more</a>
+      </article>
+      <article class="blog-card">
+        <img src="https://images.unsplash.com/photo-1529400971008-f566de0e6dfc?auto=format&fit=crop&w=800&q=80" alt="Ads">
+        <h3 class="i18n" data-en="Ads that convert faster" data-ar="إعلانات تحقق التحويل أسرع">Ads that convert faster</h3>
+        <p class="muted">Creative testing frameworks and KPI dashboards.</p>
+        <a class="btn-link" href="#">Read more</a>
+      </article>
+      <article class="blog-card">
+        <img src="https://images.unsplash.com/photo-1483478550801-ceba5fe50e8e?auto=format&fit=crop&w=800&q=80" alt="Content">
+        <h3 class="i18n" data-en="Content systems for founders" data-ar="أنظمة المحتوى للمؤسسين">Content systems for founders</h3>
+        <p class="muted">Record once, publish everywhere with templates.</p>
+        <a class="btn-link" href="#">Read more</a>
+      </article>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container footer-grid">
+    <div><div class="logo"><span class="badge">DZ</span><div>Web Flow</div></div><p class="muted" style="color:#dfe7f5; margin-top:8px;">Fresh ideas delivered weekly.</p></div>
+    <div><h4 class="badge-ghost">Quick links</h4><ul class="footer-links"><li><a href="../index.html" class="i18n" data-en="Home" data-ar="الرئيسية">Home</a></li><li><a href="services.html" class="i18n" data-en="Services" data-ar="الخدمات">Services</a></li></ul></div>
+    <div><h4 class="badge-ghost">Social</h4><div class="socials"><a href="#">in</a><a href="#">Be</a><a href="#">Dr</a></div></div>
+  </div>
+</footer>
+
+<button id="scrollTop">↑</button>
+<a class="whatsapp" href="https://wa.me/213000000" target="_blank" rel="noreferrer" aria-label="WhatsApp">✆</a>
+<div id="productModal" class="modal"><div class="modal-content"><button class="modal-close">×</button><h3 id="modalTitle">Buy</h3><p class="muted">Share your contact to confirm your purchase.</p><form><input id="modalProduct" readonly><input type="email" placeholder="Email"><button type="button" class="button-primary i18n" data-en="Request access" data-ar="طلب الوصول">Request access</button></form></div></div>
+<script src="../assets/js/script.js"></script>
+</body>
+</html>

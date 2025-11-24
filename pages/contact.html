@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact — DZ Web Flow</title>
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+<header>
+  <div class="container navbar">
+    <a class="logo" href="../index.html"><span class="badge">DZ</span><div>DZ Web Flow</div></a>
+    <div class="burger"><span></span><span></span><span></span></div>
+    <ul class="nav-links">
+      <li><a class="i18n" data-en="Home" data-ar="الرئيسية" href="../index.html">Home</a></li>
+      <li><a class="i18n" data-en="Services" data-ar="الخدمات" href="services.html">Services</a></li>
+      <li><a class="i18n" data-en="Products" data-ar="المنتجات" href="products.html">Products</a></li>
+      <li><a class="i18n" data-en="Portfolio" data-ar="الأعمال" href="portfolio.html">Portfolio</a></li>
+      <li><a class="i18n" data-en="Blog" data-ar="المدونة" href="blog.html">Blog</a></li>
+      <li><a class="i18n" data-en="About" data-ar="من نحن" href="about.html">About</a></li>
+      <li><a class="active i18n" data-en="Contact" data-ar="تواصل" href="contact.html">Contact</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button class="lang-toggle">AR</button>
+      <a class="button-outline i18n" data-en="Get Quote" data-ar="احصل على عرض" href="contact.html">Get Quote</a>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="hero" style="padding:90px 0 50px;">
+    <div class="wave-bg"></div>
+    <div class="container content">
+      <div class="copy slide-up">
+        <span class="badge-soft">Contact</span>
+        <h1 class="i18n" data-en="Let’s build momentum together" data-ar="لنصنع الزخم معاً">Let’s build momentum together</h1>
+        <p class="i18n" data-en="Tell us about your project or the account you need." data-ar="أخبرنا عن مشروعك أو الحساب المطلوب.">Tell us about your project or the account you need.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section reveal">
+    <div class="container contact-grid">
+      <div class="card">
+        <h3 class="i18n" data-en="Send a message" data-ar="أرسل رسالة">Send a message</h3>
+        <form>
+          <input class="i18n" data-en="Name" data-ar="الاسم" placeholder="Name">
+          <input class="i18n" data-en="Email" data-ar="البريد الإلكتروني" placeholder="Email" type="email">
+          <input class="i18n" data-en="Phone" data-ar="رقم الهاتف" placeholder="Phone" type="tel">
+          <select class="i18n" data-en="Service type" data-ar="نوع الخدمة">
+            <option>Social Media</option>
+            <option>Branding</option>
+            <option>Paid Ads</option>
+            <option>Website</option>
+            <option>Digital Account</option>
+          </select>
+          <textarea class="i18n" data-en="Message" data-ar="رسالتك" placeholder="Message"></textarea>
+          <button class="button-primary i18n" data-en="Send" data-ar="إرسال" type="button">Send</button>
+        </form>
+      </div>
+      <div class="card">
+        <h3 class="i18n" data-en="Visit us" data-ar="زرنا">Visit us</h3>
+        <p class="muted i18n" data-en="HQ: Algiers • Remote friendly" data-ar="المقر: الجزائر العاصمة • عمل عن بعد">HQ: Algiers • Remote friendly</p>
+        <div class="map">
+          <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3277.38783422212!2d3.058756415231073!3d36.75288727996259!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x128fada93650ebd7%3A0x8f86c09f70f9137e!2sAlgiers!5e0!3m2!1sen!2sdz!4v1700000000000!5m2!1sen!2sdz" width="100%" height="260" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+        </div>
+        <p class="muted" style="margin-top:10px;">WhatsApp: +213 000 000 • Email: hello@dzwebflow.com</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container footer-grid">
+    <div><div class="logo"><span class="badge">DZ</span><div>Web Flow</div></div><p class="muted" style="color:#dfe7f5; margin-top:8px;">We respond in under 1 hour.</p></div>
+    <div><h4 class="badge-ghost">Navigate</h4><ul class="footer-links"><li><a href="../index.html" class="i18n" data-en="Home" data-ar="الرئيسية">Home</a></li><li><a href="services.html" class="i18n" data-en="Services" data-ar="الخدمات">Services</a></li></ul></div>
+    <div><h4 class="badge-ghost">Social</h4><div class="socials"><a href="#">in</a><a href="#">Be</a><a href="#">Dr</a></div></div>
+  </div>
+</footer>
+
+<button id="scrollTop">↑</button>
+<a class="whatsapp" href="https://wa.me/213000000" target="_blank" rel="noreferrer" aria-label="WhatsApp">✆</a>
+<div id="productModal" class="modal"><div class="modal-content"><button class="modal-close">×</button><h3 id="modalTitle">Buy</h3><p class="muted">Share your contact to confirm your purchase.</p><form><input id="modalProduct" readonly><input type="email" placeholder="Email"><button type="button" class="button-primary i18n" data-en="Request access" data-ar="طلب الوصول">Request access</button></form></div></div>
+<script src="../assets/js/script.js"></script>
+</body>
+</html>
